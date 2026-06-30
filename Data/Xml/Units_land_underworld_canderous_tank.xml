@@ -1,0 +1,1257 @@
+<?xml version="1.0"?>
+
+
+
+<Canderous_Tank_Data>
+
+	<GroundVehicle Name="Canderous_Assault_Tank">
+		<Variant_Of_Existing_Type>AAT</Variant_Of_Existing_Type>
+		<Build_Tab_Land_Units>No</Build_Tab_Land_Units>
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Tech_Level>99</Tech_Level>
+	</GroundVehicle>
+
+	<GroundVehicle Name="AAT">
+		<Blob_Shadow_Below_Detail_Level>2</Blob_Shadow_Below_Detail_Level>
+		<Blob_Shadow_Scale>65.0, 65.0</Blob_Shadow_Scale>
+		<Blob_Shadow_Material_Name>Generic_Shadow</Blob_Shadow_Material_Name>
+		<Text_ID>TEXT_UNIT_AAT</Text_ID>
+		<Encyclopedia_Good_Against> M1_Repulsor_Tank at-te AT_AT_Walker </Encyclopedia_Good_Against>
+		<Encyclopedia_Vulnerable_To> AT_AT_Walker AT-AP </Encyclopedia_Vulnerable_To>
+  		<Encyclopedia_Text>TEXT_TOOLTIP_AAT</Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_HEAVY_VEHICLE</Encyclopedia_Unit_Class>
+
+		<Land_Model_Name>cis_aat.ALO</Land_Model_Name>
+		<Mass>1.0</Mass>
+		<Scale_Factor>1.2</Scale_Factor>
+		<!--<Is_Sprite>No</Is_Sprite>-->
+		<Type>Hover</Type>
+		<Deploys>No</Deploys>
+		<Affiliation>Underworld</Affiliation>
+		<Political_Control>0</Political_Control>
+		<Is_Affected_By_Gravity_Control_Field> Yes </Is_Affected_By_Gravity_Control_Field>
+		
+        <Ranking_In_Category>5</Ranking_In_Category>
+		<Max_Speed>0.7</Max_Speed>
+		<Max_Rate_Of_Turn>6.0</Max_Rate_Of_Turn>
+		<Space_Layer> Land </Space_Layer>
+		<UnitCollisionClass> Vehicle </UnitCollisionClass>
+		<OverrideAcceleration> .05 </OverrideAcceleration>
+		<OverrideDeceleration> .05 </OverrideDeceleration>
+		<FormationSpacing> 1 </FormationSpacing>
+		<FormationOrder> 8 </FormationOrder>
+		<FormationGrouping> Standard </FormationGrouping>
+		<FormationRaggedness> .6 </FormationRaggedness>
+		<MaxJiggleDistance> 5 </MaxJiggleDistance>
+		<MinimumPushReturnDistance> 100 </MinimumPushReturnDistance>
+		<Custom_Hard_XExtent> 20.0 </Custom_Hard_XExtent>
+		<Custom_Hard_YExtent> 22.0 </Custom_Hard_YExtent>
+		<MovementPredictionInterval> 3.0 </MovementPredictionInterval>		
+		
+		<Armor_Type> Armor_T4B </Armor_Type>
+		<Size_Value>75</Size_Value>
+		<Damage>20</Damage>
+		<Shield_Points>0</Shield_Points>
+		<Tactical_Health>500</Tactical_Health>
+		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
+		<Energy_Capacity>999</Energy_Capacity>
+		<Energy_Refresh_Rate>999</Energy_Refresh_Rate>
+
+		<Behavior> SELECTABLE </Behavior>
+		<LandBehavior>AFFECTED_BY_SHIELD, HUNT, WALK_LOCOMOTOR, IDLE, TARGETING, WEAPON, TURRET, POWERED, REVEAL, HIDE_WHEN_FOGGED, SQUASH, SURFACE_FX, UNIT_AI, TELEKINESIS_TARGET,STUNNABLE,DAMAGE_TRACKING</LandBehavior>
+		<Property_Flags>GoodInfantryCrusher</Property_Flags>
+		<SurfaceFX_Name>Hover</SurfaceFX_Name>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Collidable_By_Projectile_Dead>Yes</Collidable_By_Projectile_Dead>
+		
+		<HardPoints>
+			HP_AAT_00, HP_AAT_01
+		</HardPoints>
+
+		<Turret_Rotate_Extent_Degrees>360</Turret_Rotate_Extent_Degrees>
+		<Turret_Elevate_Extent_Degrees>40</Turret_Elevate_Extent_Degrees>
+		<Turret_Bone_Name>Turret_00</Turret_Bone_Name>
+		<Barrel_Bone_Name>barrel_00</Barrel_Bone_Name>
+		<Turret_Rotate_Speed>3.0</Turret_Rotate_Speed>
+		<Apply_Z_Turret_Rotate_To_Axis>2</Apply_Z_Turret_Rotate_To_Axis>
+		<Apply_Y_Turret_Rotate_To_Axis>1</Apply_Y_Turret_Rotate_To_Axis>
+		<Turret_Targets_Ground_Vehicles> 1 </Turret_Targets_Ground_Vehicles>
+		<Turret_Targets_Ground_Infantry> 2 </Turret_Targets_Ground_Infantry>
+		<Turret_Targets_Air_Vehicles> 4 </Turret_Targets_Air_Vehicles>
+		<Turret_Targets_Anything_Else> 3 </Turret_Targets_Anything_Else>
+
+		<Projectile_Types>Proj_Ground_Laser_Cannon_Red_T4B</Projectile_Types>
+
+		<Land_FOW_Reveal_Range>210.0</Land_FOW_Reveal_Range>
+		<Targeting_Max_Attack_Distance>200.0</Targeting_Max_Attack_Distance>
+		<Ranged_Target_Z_Adjust>6.0</Ranged_Target_Z_Adjust>
+		<Projectile_Fire_Recharge_Seconds>0.75</Projectile_Fire_Recharge_Seconds>
+		<Projectile_Fire_Pulse_Count>1</Projectile_Fire_Pulse_Count>
+
+		<Targeting_Fire_Inaccuracy> Infantry, 20.0 </Targeting_Fire_Inaccuracy>
+		<Targeting_Fire_Inaccuracy> Vehicle, 0.0 </Targeting_Fire_Inaccuracy>
+		<Targeting_Fire_Inaccuracy> Air, 70.0 </Targeting_Fire_Inaccuracy>
+		<Targeting_Fire_Inaccuracy> Structure, 1.0 </Targeting_Fire_Inaccuracy>
+
+		<Death_Explosions>Large_Explosion_Land</Death_Explosions>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Collidable_By_Projectile_Dead>Yes</Collidable_By_Projectile_Dead>
+
+		<SFXEvent_Fire>Unit_AAT_Fire</SFXEvent_Fire>
+		<SFXEvent_Select>Unit_Select_T4B_Tank</SFXEvent_Select>
+		<SFXEvent_Move>Unit_Move_T4B_Tank</SFXEvent_Move>
+		<SFXEvent_Fleet_Move>Unit_Fleet_Move_T4B_Tank</SFXEvent_Fleet_Move>
+		<SFXEvent_Attack>Unit_Attack_T4B_Tank</SFXEvent_Attack>
+		<SFXEvent_Guard>Unit_Guard_T4B_Tank</SFXEvent_Guard>
+
+		<SFXEvent_Assist_Move> Unit_Assist_Move_T4B_Tank </SFXEvent_Assist_Move>		
+		<SFXEvent_Assist_Attack> Unit_Assist_Attack_T4B_Tank</SFXEvent_Assist_Attack>
+
+		<SFXEvent_Turret_Rotating_Loop> Vehicle_Turret_Motor </SFXEvent_Turret_Rotating_Loop>
+
+		<Death_SFXEvent_Start_Die>Unit_Tank_Death_SFX</Death_SFXEvent_Start_Die>
+
+		<SFXEvent_Engine_Idle_Loop> Unit_2M_Idle_Engine_Loop </SFXEvent_Engine_Idle_Loop>
+		<SFXEvent_Engine_Moving_Loop> Unit_AAT_Engine_Loop </SFXEvent_Engine_Moving_Loop>
+
+		<SFXEvent_Unit_Lost> UHD_Unit_Destroyed </SFXEvent_Unit_Lost>
+		<SFXEvent_Tactical_Build_Started> UHD_Reinforcements_En_Route </SFXEvent_Tactical_Build_Started>		
+		<SFXEvent_Tactical_Build_Complete> UHD_Reinforcements_Available </SFXEvent_Tactical_Build_Complete>		
+		<SFXEvent_Tactical_Build_Cancelled> UHD_Reinforcements_Cancelled  </SFXEvent_Tactical_Build_Cancelled>
+
+		<Land_Damage_Thresholds>1, 0.66, 0.33</Land_Damage_Thresholds>
+		<Land_Damage_Alternates>0, 1, 2</Land_Damage_Alternates>
+		<Land_Damage_SFX>null,SFX_Grenade_Detonation, SFX_Grenade_Detonation</Land_Damage_SFX>
+        <Remove_Upon_Death>true</Remove_Upon_Death>
+
+		<CategoryMask> Vehicle </CategoryMask>
+		<MovementClass>Hover</MovementClass>
+		<OccupationStyle>1x1</OccupationStyle>
+		<Victory_Relevant>yes</Victory_Relevant>
+		<Ground_Vehicle_Turret_Target> Yes </Ground_Vehicle_Turret_Target>
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+		<Overall_Length>20.0</Overall_Length> <!-- For vehicle pitching up and down on terrain (40 by geometry -->
+		<Overall_Width>25.0</Overall_Width> <!-- For vehicle rolling left and right on terrain (50 by geometry) -->
+		<Has_Land_Evaluator>Yes</Has_Land_Evaluator>
+		<No_Reflection_Below_Detail_Level>99</No_Reflection_Below_Detail_Level>
+		<No_Refraction_Below_Detail_Level>3</No_Refraction_Below_Detail_Level>
+		<Occlusion_Silhouette_Enabled>1</Occlusion_Silhouette_Enabled>
+		
+		<AI_Combat_Power>200</AI_Combat_Power>
+
+		<Idle_Chase_Range>0.0</Idle_Chase_Range>
+		<Guard_Chase_Range>200.0</Guard_Chase_Range>
+		<Attack_Move_Response_Range>150.0</Attack_Move_Response_Range>
+		<Targeting_Stickiness_Time_Threshold>5.0</Targeting_Stickiness_Time_Threshold>
+		<Targeting_Priority_Set>AntiVehicleStructure</Targeting_Priority_Set>
+		<Autonomous_Move_Extension_Vs_Attacker>100.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<Select_Box_Scale>75</Select_Box_Scale>
+		<Select_Box_Z_Adjust>3.0f</Select_Box_Z_Adjust>
+		<GUI_Bracket_Size>1</GUI_Bracket_Size>
+
+		<Weather_Category>Hover</Weather_Category>
+		<Icon_Name>i_button_aat_tank.tga</Icon_Name>
+		
+		<Influences_Capture_Point> False </Influences_Capture_Point>
+		<Vehicle_Thief_Inside_Clone>AAT_Captured</Vehicle_Thief_Inside_Clone>
+		<Tactical_Bribe_Cost>200</Tactical_Bribe_Cost>
+
+		<!-- Non-Hero unit abilities description -->
+        		<Unit_Abilities_Data SubObjectList="Yes">
+            			<Unit_Ability>
+                		<Type>HUNT</Type>
+            			</Unit_Ability>
+        		</Unit_Abilities_Data>
+
+		<Base_Shield_Penetration_Particle>Shield_Penetration_Effect_Particle</Base_Shield_Penetration_Particle>
+		<Score_Cost_Credits>200</Score_Cost_Credits>
+        <Converted_To_Enemy_Die_Time_Seconds>60</Converted_To_Enemy_Die_Time_Seconds>
+	</GroundVehicle>
+
+	<GroundVehicle Name="AAT_Captured">
+		<Variant_Of_Existing_Type>AAT</Variant_Of_Existing_Type>
+		<Icon_Name>i_button_chewbacca_aat_tank.tga</Icon_Name>
+	
+		<!-- MUST have same abilities PLUS EJECT_THIEF -->
+		<!-- Non-Hero unit abilities description -->
+		<Unit_Abilities_Data SubObjectList="Yes">
+		
+            		<Unit_Ability>
+                		<Type>HUNT</Type>
+            		</Unit_Ability>
+
+			<Unit_Ability>
+				<Type>EJECT_VEHICLE_THIEF</Type>
+				<Recharge_Seconds>10</Recharge_Seconds>
+			</Unit_Ability>
+			
+		</Unit_Abilities_Data>
+	</GroundVehicle>
+
+	<GroundVehicle Name="old_Canderous_Assault_Tank">
+		<Text_ID>TEXT_UNIT_CANDEROUS_TANK</Text_ID>
+		<Encyclopedia_Good_Against> Republic_Gunship AT_AT_Walker M1_Repulsor_Tank  </Encyclopedia_Good_Against>
+		<Encyclopedia_Vulnerable_To> AT-AP MPTL SPHA-T </Encyclopedia_Vulnerable_To>
+		<Encyclopedia_Text>TEXT_TOOLTIP_TEXT_UNIT_CANDEROUS_TANK</Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_HEAVY_VEHICLE</Encyclopedia_Unit_Class>
+		<Icon_Name> i_button_uv_cander_tank.tga </Icon_Name>
+
+		<Land_Model_Name>UV_CanderousAssaultTank.alo</Land_Model_Name>
+		<Mass>1.0</Mass>
+		<Scale_Factor>0.17</Scale_Factor>
+		<Select_Box_Scale>540</Select_Box_Scale>
+		<Select_Box_Z_Adjust>3.0f</Select_Box_Z_Adjust>
+
+		<Affiliation>Underworld</Affiliation>
+        
+		<Max_Speed>1.25</Max_Speed>
+		<Movement_Animation_Speed> 1.0 </Movement_Animation_Speed>
+		<Max_Rate_Of_Turn>4.5</Max_Rate_Of_Turn>
+		<Space_Layer> Land </Space_Layer>
+		<Size_Value>60</Size_Value>
+		<UnitCollisionClass> Vehicle </UnitCollisionClass>
+		<OverrideAcceleration> .1 </OverrideAcceleration>
+		<OverrideDeceleration> .1 </OverrideDeceleration>
+
+		<Behavior> SELECTABLE </Behavior>
+		<LandBehavior>ABILITY_COUNTDOWN, LURE, AFFECTED_BY_SHIELD, WALK_LOCOMOTOR, IDLE, TARGETING, WEAPON, TURRET, POWERED, SHIELDED, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, TELEKINESIS_TARGET,STUNNABLE, WIND_DISTURBANCE, SURFACE_FX,DAMAGE_TRACKING</LandBehavior>
+
+		<Is_Affected_By_Gravity_Control_Field> Yes </Is_Affected_By_Gravity_Control_Field>
+		<Base_Shield_Penetration_Particle>Shield_Penetration_Effect_Particle</Base_Shield_Penetration_Particle>
+
+		<Armor_Type> Armor_T4B </Armor_Type>
+        <Shield_Armor_Type>Shield_Tank</Shield_Armor_Type>
+
+		<Tactical_Health>382</Tactical_Health>
+		<Shield_Points>270</Shield_Points>
+		<Shield_Refresh_Rate>17</Shield_Refresh_Rate>
+		<Energy_Capacity>999</Energy_Capacity>
+		<Energy_Refresh_Rate>999</Energy_Refresh_Rate>
+		<Ranged_Target_Z_Adjust>12.0</Ranged_Target_Z_Adjust>
+		<Damage>10</Damage>
+
+		<Turret_Rotate_Extent_Degrees>360</Turret_Rotate_Extent_Degrees>
+		<Turret_Elevate_Extent_Degrees>60</Turret_Elevate_Extent_Degrees>
+		<Turret_Bone_Name>b_turret</Turret_Bone_Name>
+		<Barrel_Bone_Name>b_barrel</Barrel_Bone_Name>
+		<Turret_Rotate_Speed>5.0</Turret_Rotate_Speed>
+		<Apply_Z_Turret_Rotate_To_Axis>2</Apply_Z_Turret_Rotate_To_Axis>
+		<Apply_Y_Turret_Rotate_To_Axis>1</Apply_Y_Turret_Rotate_To_Axis>
+		
+		<Turret_Targets_Ground_Vehicles> 1 </Turret_Targets_Ground_Vehicles>
+		<Turret_Targets_Ground_Infantry> 3 </Turret_Targets_Ground_Infantry>
+		<Turret_Targets_Air_Vehicles> 2 </Turret_Targets_Air_Vehicles>
+		<Turret_Targets_Anything_Else> 4 </Turret_Targets_Anything_Else>
+
+		<Projectile_Types>Proj_Mass_Driver_Tank</Projectile_Types>
+		<Projectile_Fire_Pulse_Count>2</Projectile_Fire_Pulse_Count>
+		<Projectile_Fire_Pulse_Delay_Seconds>0.2</Projectile_Fire_Pulse_Delay_Seconds>
+		<Projectile_Fire_Recharge_Seconds>1.0</Projectile_Fire_Recharge_Seconds>
+		
+		<Land_FOW_Reveal_Range>260.0</Land_FOW_Reveal_Range>
+		<Targeting_Max_Attack_Distance>250.0</Targeting_Max_Attack_Distance>
+
+		<Targeting_Fire_Inaccuracy> Infantry, 15.0 </Targeting_Fire_Inaccuracy>
+		<Targeting_Fire_Inaccuracy> Vehicle, 1.0 </Targeting_Fire_Inaccuracy>
+		<Targeting_Fire_Inaccuracy> Air, 5.0 </Targeting_Fire_Inaccuracy>
+		<Targeting_Fire_Inaccuracy> Structure, 5.0 </Targeting_Fire_Inaccuracy>
+
+		<SurfaceFX_Name>Hover</SurfaceFX_Name>
+		<Death_Explosions>Large_Explosion_Land</Death_Explosions>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Collidable_By_Projectile_Dead>Yes</Collidable_By_Projectile_Dead>
+
+		<Land_Damage_Thresholds>1, 0.66, 0.33</Land_Damage_Thresholds>
+		<Land_Damage_Alternates>0, 1, 2</Land_Damage_Alternates>
+		<Land_Damage_SFX>null,SFX_Grenade_Detonation, SFX_Grenade_Detonation</Land_Damage_SFX>
+        <Remove_Upon_Death>true</Remove_Upon_Death>
+
+		<CategoryMask> Vehicle </CategoryMask>
+		<MovementClass>Hover</MovementClass>
+		<OccupationStyle>1x1</OccupationStyle>
+		<Victory_Relevant>yes</Victory_Relevant>
+		<No_Reflection_Below_Detail_Level>99</No_Reflection_Below_Detail_Level>
+		<No_Refraction_Below_Detail_Level>3</No_Refraction_Below_Detail_Level>
+		<Occlusion_Silhouette_Enabled>1</Occlusion_Silhouette_Enabled>
+		<Blob_Shadow_Below_Detail_Level>2</Blob_Shadow_Below_Detail_Level>
+		<Blob_Shadow_Scale>65.0, 65.0</Blob_Shadow_Scale>
+		<Blob_Shadow_Material_Name>Generic_Shadow</Blob_Shadow_Material_Name>
+		<Ground_Vehicle_Turret_Target> Yes </Ground_Vehicle_Turret_Target>
+		<Is_Squashable_By_Supercrusher>Yes</Is_Squashable_By_Supercrusher>
+
+		<Wind_Disturbance_Radius>50</Wind_Disturbance_Radius>
+		<Wind_Disturbance_Strength>10</Wind_Disturbance_Strength>
+		<Wind_Disturbance_Sphere_Alpha>0.4</Wind_Disturbance_Sphere_Alpha>
+
+		<SFXEvent_Fire>Unit_Tank_Repulsor_Fire</SFXEvent_Fire>
+		<SFXEvent_Select>Unit_Select_Canderous_Tank</SFXEvent_Select>
+		<SFXEvent_Move>Unit_Move_Canderous_Tank</SFXEvent_Move>
+		<SFXEvent_Fleet_Move>Unit_Fleet_Move_Canderous_Tank</SFXEvent_Fleet_Move>
+		<SFXEvent_Attack>Unit_Attack_Canderous_Tank</SFXEvent_Attack>
+		<SFXEvent_Guard>Unit_Guard_Canderous_Tank</SFXEvent_Guard>
+		<SFXEvent_Turret_Rotating_Loop> Vehicle_Turret_Motor </SFXEvent_Turret_Rotating_Loop>
+		<SFXEvent_Engine_Idle_Loop> Unit_2M_Idle_Engine_Loop </SFXEvent_Engine_Idle_Loop>
+		<SFXEvent_Engine_Moving_Loop> Unit_2M_Moving_Engine_Loop </SFXEvent_Engine_Moving_Loop>
+		<SFXEvent_Assist_Move> Unit_Assist_Move_Canderous_Tank </SFXEvent_Assist_Move>		
+		<SFXEvent_Assist_Attack> Unit_Assist_Attack_Canderous_Tank</SFXEvent_Assist_Attack>
+		<SFXEvent_Unit_Lost> UHD_Unit_Destroyed </SFXEvent_Unit_Lost>
+		<SFXEvent_Tactical_Build_Started> UHD_Reinforcements_En_Route </SFXEvent_Tactical_Build_Started>		
+		<SFXEvent_Tactical_Build_Complete> UHD_Reinforcements_Available </SFXEvent_Tactical_Build_Complete>		
+		<SFXEvent_Tactical_Build_Cancelled> UHD_Reinforcements_Cancelled  </SFXEvent_Tactical_Build_Cancelled>
+
+        <Ranking_In_Category>6</Ranking_In_Category>
+        <FormationSpacing> 2.75 </FormationSpacing>
+		<FormationOrder> 5 </FormationOrder>
+		<FormationGrouping> Standard </FormationGrouping>
+		<FormationRaggedness> 1 </FormationRaggedness>
+		<MaxJiggleDistance> 0 </MaxJiggleDistance>
+		<MinimumPushReturnDistance> 100 </MinimumPushReturnDistance>
+		<UseSecondaryFacing> true </UseSecondaryFacing>
+		<SecondaryTurnInPlaceROTCoefficient> .4 </SecondaryTurnInPlaceROTCoefficient>
+		<SecondaryTurnAngle> 90 </SecondaryTurnAngle>
+		<MinSecondaryTurnROTCoefficient> .4 </MinSecondaryTurnROTCoefficient>
+		<MaxSecondaryTurnROTCoefficient> .9 </MaxSecondaryTurnROTCoefficient>
+		<SecondaryTurnLookaheadDistance> 60 </SecondaryTurnLookaheadDistance>
+		<Custom_Hard_XExtent> 55.0 </Custom_Hard_XExtent>
+		<Custom_Hard_YExtent> 35.0 </Custom_Hard_YExtent>
+
+		<Death_SFXEvent_Start_Die>Unit_Tank_Death_SFX</Death_SFXEvent_Start_Die>
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+		<Overall_Length>40.0</Overall_Length> <!-- For vehicle pitching up and down on terrain -->
+		<Overall_Width>25.0</Overall_Width> <!-- For vehicle rolling left and right on terrain (30 by geometry)-->
+		<Has_Land_Evaluator>Yes</Has_Land_Evaluator>
+		<AI_Combat_Power>200</AI_Combat_Power>
+
+		<Idle_Chase_Range>0.0</Idle_Chase_Range>
+		<Guard_Chase_Range>200.0</Guard_Chase_Range>
+		<Attack_Move_Response_Range>150.0</Attack_Move_Response_Range>
+		<Targeting_Stickiness_Time_Threshold>5.0</Targeting_Stickiness_Time_Threshold>
+		<Targeting_Priority_Set>Anti_All_Attack_Priority</Targeting_Priority_Set>
+		<Autonomous_Move_Extension_Vs_Attacker>100.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<Weather_Category>Hover</Weather_Category>
+		<Score_Cost_Credits>125</Score_Cost_Credits>
+		<Influences_Capture_Point> False </Influences_Capture_Point>
+		
+        <Converted_To_Enemy_Die_Time_Seconds>45</Converted_To_Enemy_Die_Time_Seconds>
+		<Vehicle_Thief_Inside_Clone>Canderous_Assault_Tank_Captured</Vehicle_Thief_Inside_Clone>
+
+		<Tactical_Bribe_Cost>100</Tactical_Bribe_Cost>
+
+		<!-- Non-Hero unit abilities description -->
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<!-- Primary ability -->
+			<Unit_Ability>
+				<Type>LURE</Type>
+				<Alternate_Name_Text>TEXT_TOOLTIP_SYSTEM_CONTROL</Alternate_Name_Text>
+				<Alternate_Description_Text>TEXT_SYSTEM_CONTROL_DESCRIPTION</Alternate_Description_Text>
+
+
+				<!-- If you change this - please make sure you communicate the change to artists (to Mike specifically).
+				     Any change to this radius will require a manual adjustment to the particle effect. Thank you. -->
+				<Effective_Radius>350</Effective_Radius>
+
+				<Target_Types>
+						AT_AT_Walker,
+						AT_ST_Walker,
+						AT_AA_Walker,
+						SPMAT_Walker,
+						Snowspeeder,
+						MPTL,
+						T2B_Tank,
+						T4B_Tank,
+						TIE_Crawler,
+						M1_Repulsor_Tank,
+						Pirate_Skiff,
+						Pirate_Skiff_E,
+						Pirate_Skiff_R,
+						Pirate_Skiff_U,
+						Empire_Anti_Infantry_Turret,
+						Rebel_Anti_Infantry_Turret,
+						Pirate_Anti_Infantry_Turret,
+						Empire_Anti_Vehicle_Turret,
+						Rebel_Anti_Vehicle_Turret,
+						Pirate_Anti_Vehicle_Turret,
+						Underworld_Mass_Driver_Turret,
+						Underworld_Torpedo_Turret,
+						Underworld_Rocket_Pod,
+						Empire_Grenade_Mortar,
+						Hutt_Grenade_Mortar,
+						Rebel_Rapid_Fire_Laser_Turret,
+						Hutt_Rapid_Fire_Laser_Turret,
+						Dark_Trooper_PhaseI,
+						Dark_Trooper_PhaseII,
+						Dark_Trooper_PhaseIII,
+						HAV_Juggernaut,
+						Lancet_Air_Artillery,
+						Gallofree_HTT_Transport,
+						Canderous_Assault_Tank,
+						Destroyer_Droid,
+						MAL_Rocket_Vehicle,
+						MZ8_Pulse_Cannon_Tank,
+						Swamp_Speeder_E,
+						Swamp_Speeder_R,
+						Swamp_Speeder_U,
+						Swamp_Speeder_P,
+						Pod_Walker_Rebel,
+						Pod_Walker_Empire,
+						Pod_Walker_Underworld,
+						Pod_Walker_Pirate,
+						Hutt_Pod_Walker,
+						Hutt_Skiff,
+						Hutt_Swamp_Speeder,
+						at-te,
+						AT-AP,
+						Republic_Swamp_Speeder,
+						Republic_Gunship,
+						SPHA-T
+				</Target_Types>
+
+				<Recharge_Seconds>50</Recharge_Seconds>
+				<Expiration_Seconds>6</Expiration_Seconds>
+				
+				<Is_Pulsing>Yes</Is_Pulsing>
+				<Pulse_Frequency_Secs>0.5</Pulse_Frequency_Secs>
+				<Max_Number_Of_Pulses>40</Max_Number_Of_Pulses>
+				<Particle_Effect>canderous_lure</Particle_Effect>
+	
+				<Mod_Multiplier>TAKE_DAMAGE_MULTIPLIER,	0.25f</Mod_Multiplier><!-- Invulnerable -->
+			</Unit_Ability>
+			
+		</Unit_Abilities_Data>
+
+	</GroundVehicle>
+
+	<GroundVehicle Name="Canderous_Assault_Tank_Captured">
+		<Variant_Of_Existing_Type>Canderous_Assault_Tank</Variant_Of_Existing_Type>
+		<Icon_Name>i_button_chewbacca_uv_cander_tank.tga</Icon_Name>
+
+		<!-- MUST have same abilities PLUS EJECT_THIEF -->
+		<!-- Non-Hero unit abilities description -->
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<!-- Primary ability -->
+			<Unit_Ability>
+				<Type>LURE</Type>
+				<Alternate_Name_Text>TEXT_TOOLTIP_SYSTEM_CONTROL</Alternate_Name_Text>
+				<Alternate_Description_Text>TEXT_SYSTEM_CONTROL_DESCRIPTION</Alternate_Description_Text>
+				<!-- If you change this - please make sure you communicate the change to artists (to Mike specifically).
+				     Any change to this radius will require a manual adjustment to the particle effect. Thank you. -->
+				<Effective_Radius>350</Effective_Radius>
+
+				<Target_Types>
+						AT_AT_Walker,
+						AT_ST_Walker,
+						AT_AA_Walker,
+						SPMAT_Walker,
+						Snowspeeder,
+						MPTL,
+						T2B_Tank,
+						T4B_Tank,
+						TIE_Crawler,
+						M1_Repulsor_Tank,
+						Pirate_Skiff,
+						Pirate_Skiff_E,
+						Pirate_Skiff_R,
+						Pirate_Skiff_U,
+						Empire_Anti_Infantry_Turret,
+						Rebel_Anti_Infantry_Turret,
+						Pirate_Anti_Infantry_Turret,
+						Empire_Anti_Vehicle_Turret,
+						Rebel_Anti_Vehicle_Turret,
+						Pirate_Anti_Vehicle_Turret,
+						Underworld_Mass_Driver_Turret,
+						Underworld_Torpedo_Turret,
+						Underworld_Rocket_Pod,
+						Empire_Grenade_Mortar,
+						Hutt_Grenade_Mortar,
+						Rebel_Rapid_Fire_Laser_Turret,
+						Hutt_Rapid_Fire_Laser_Turret,
+						Dark_Trooper_PhaseI,
+						Dark_Trooper_PhaseII,
+						Dark_Trooper_PhaseIII,
+						HAV_Juggernaut,
+						Lancet_Air_Artillery,
+						Gallofree_HTT_Transport,
+						Canderous_Assault_Tank,
+						Destroyer_Droid,
+						MAL_Rocket_Vehicle,
+						MZ8_Pulse_Cannon_Tank,
+						Swamp_Speeder_E,
+						Swamp_Speeder_R,
+						Swamp_Speeder_U,
+						Swamp_Speeder_P,
+						Pod_Walker_Rebel,
+						Pod_Walker_Empire,
+						Pod_Walker_Underworld,
+						Pod_Walker_Pirate,
+						Hutt_Pod_Walker,
+						Hutt_Skiff,
+						Hutt_Swamp_Speeder,
+						at-te,
+						AT-AP,
+						Republic_Swamp_Speeder,
+						Republic_Gunship,
+						SPHA-T
+				</Target_Types>
+
+				<Recharge_Seconds>50</Recharge_Seconds>
+				<Expiration_Seconds>6</Expiration_Seconds>
+				
+				<Is_Pulsing>Yes</Is_Pulsing>
+				<Pulse_Frequency_Secs>0.5</Pulse_Frequency_Secs>
+				<Max_Number_Of_Pulses>40</Max_Number_Of_Pulses>
+				<Particle_Effect>Lure_Ability_Particle</Particle_Effect>
+	
+				<Mod_Multiplier>TAKE_DAMAGE_MULTIPLIER,	0.25f</Mod_Multiplier><!-- Invulnerable -->
+			</Unit_Ability>
+			
+			<!-- Primary ability -->
+			<Unit_Ability>
+				<Type>EJECT_VEHICLE_THIEF</Type>
+				<Recharge_Seconds>10</Recharge_Seconds> <!-- time that the user can't eject thief, kicks in right away -->
+			</Unit_Ability>
+			
+		</Unit_Abilities_Data>
+	</GroundVehicle>
+
+	<GroundCompany Name="Canderous_Assault_Tank_Company">
+		<Variant_Of_Existing_Type>AAT_Brigade</Variant_Of_Existing_Type>
+		<Tech_Level>99</Tech_Level>
+		<Build_Tab_Land_Units>No</Build_Tab_Land_Units>
+	</GroundCompany>
+
+	<GroundCompany Name="AAT_Brigade">
+		<Text_ID>TEXT_AAT_BRIGADE</Text_ID>
+		<Encyclopedia_Good_Against> M1_Repulsor_Tank AT_ST_Walker AT_AT_Walker </Encyclopedia_Good_Against>
+		<Encyclopedia_Vulnerable_To> AT_AT_Walker </Encyclopedia_Vulnerable_To>
+		<GUI_Row> 1 </GUI_Row>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Damage>60</Damage>
+		<Autoresolve_Health>100</Autoresolve_Health>
+		<Affiliation>Underworld</Affiliation>
+		<Build_Cost_Credits>600</Build_Cost_Credits>
+		<Piracy_Value_Credits>50</Piracy_Value_Credits>
+		<Build_Time_Seconds>90</Build_Time_Seconds>
+		<Build_Time_Reduced_By_Multiple_Factories> Yes </Build_Time_Reduced_By_Multiple_Factories>
+		<Build_Tab_Land_Units>Yes</Build_Tab_Land_Units>
+		<Tech_Level>1</Tech_Level>
+		<Required_Timeline>0</Required_Timeline>
+		<!--<Required_Ground_Base_Level>5</Required_Ground_Base_Level>-->
+		<Required_Ground_Base_Level>1</Required_Ground_Base_Level>
+		<Required_Star_Base_Level>0</Required_Star_Base_Level>
+		<Required_Special_Structures>U_Ground_Vehicle_Factory</Required_Special_Structures>
+		<Required_Planets />
+		<Behavior>DUMMY_GROUND_COMPANY</Behavior>
+		<Formation_Priority>3</Formation_Priority>
+		<Is_Escort>yes</Is_Escort>
+		<Ship_Class>walker</Ship_Class>
+		<Company_Transport_Unit>TF_Lander</Company_Transport_Unit>
+		<Company_Units>AAT, AAT, AAT</Company_Units>
+		<Max_Squad_Size> 1 </Max_Squad_Size>
+		<Icon_Name>i_button_aat_tank.tga</Icon_Name>
+		<Cheap_Bribe_Cost>45</Cheap_Bribe_Cost>
+		<Expensive_Bribe_Cost>90</Expensive_Bribe_Cost>
+
+		<SFXEvent_Build_Started>UHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>UHD_Vehicle_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Canderous_Tank</SFXEvent_Build_Complete>
+		<SFXEvent_Fleet_Move>Unit_Fleet_Move_Canderous_Tank</SFXEvent_Fleet_Move>
+		<Score_Cost_Credits>600</Score_Cost_Credits>
+			
+		<!-- Non-Hero unit abilities description -->
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<!-- Primary ability -->
+			<Unit_Ability>
+				<Type>HUNT</Type>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+		
+		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
+		<Tactical_Build_Cost_Multiplayer>1400</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Time_Seconds>23</Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites>UC_Level_Three_Tech_Upgrade</Tactical_Build_Prerequisites>
+		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+		<!--<Build_Limit_Current_Per_Player>0</Build_Limit_Current_Per_Player>-->
+		<!--<Build_Limit_Lifetime_Per_Player>0</Build_Limit_Lifetime_Per_Player>--> 
+		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
+        
+  		<Encyclopedia_Text>TEXT_TOOLTIP_AAT</Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_HEAVY_VEHICLE</Encyclopedia_Unit_Class>
+        <Maintenance_Cost>0.05</Maintenance_Cost>
+		<Population_Value>1</Population_Value>
+
+	</GroundCompany>
+	
+
+	<GroundCompany Name="old_Canderous_Assault_Tank_Company">
+		<Text_ID>TEXT_UNIT_CANDEROUS_TANK_COMPANY</Text_ID>
+		<Encyclopedia_Good_Against> Republic_Gunship AT_AT_Walker M1_Repulsor_Tank  </Encyclopedia_Good_Against>
+		<Encyclopedia_Vulnerable_To> AT-AP MPTL SPHA-T </Encyclopedia_Vulnerable_To>
+		<Encyclopedia_Text>TEXT_TOOLTIP_TEXT_UNIT_CANDEROUS_TANK</Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_HEAVY_VEHICLE</Encyclopedia_Unit_Class>
+		<Icon_Name>i_button_uv_cander_tank.tga</Icon_Name>
+
+		<GUI_Row> 1 </GUI_Row>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Damage>20</Damage>
+		<Autoresolve_Health>90</Autoresolve_Health>
+		
+		<Affiliation>Underworld</Affiliation>
+		<Build_Cost_Credits>2200</Build_Cost_Credits>
+		<Build_Time_Seconds>22</Build_Time_Seconds>
+		<Build_Time_Reduced_By_Multiple_Factories> Yes </Build_Time_Reduced_By_Multiple_Factories>
+		<Build_Tab_Land_Units>Yes</Build_Tab_Land_Units>
+		<Tech_Level>99</Tech_Level>
+		<Required_Timeline>0</Required_Timeline>
+		<Required_Ground_Base_Level>1</Required_Ground_Base_Level>
+		<Required_Star_Base_Level>0</Required_Star_Base_Level>
+		<Required_Special_Structures>U_Ground_Vehicle_Factory</Required_Special_Structures>
+		<Required_Planets />
+
+		<Behavior>DUMMY_GROUND_COMPANY</Behavior>
+		<Formation_Priority>2</Formation_Priority>
+		<Is_Escort>yes</Is_Escort>
+		<Ship_Class>tank</Ship_Class>
+		<Company_Transport_Unit>TF_Lander</Company_Transport_Unit>
+		<Company_Units>Canderous_Assault_Tank, Canderous_Assault_Tank, Canderous_Assault_Tank</Company_Units>
+		<Max_Squad_Size> 1 </Max_Squad_Size>
+		<Score_Cost_Credits>180</Score_Cost_Credits>
+		<Population_Value>1</Population_Value>
+		<Maintenance_Cost>0.05</Maintenance_Cost>
+
+		<Cheap_Bribe_Cost>45</Cheap_Bribe_Cost>
+		<Expensive_Bribe_Cost>90</Expensive_Bribe_Cost>
+
+		<SFXEvent_Build_Started>UHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>UHD_Vehicle_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Canderous_Tank</SFXEvent_Build_Complete>
+		<SFXEvent_Fleet_Move>Unit_Fleet_Move_Canderous_Tank</SFXEvent_Fleet_Move>
+
+		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
+		<Tactical_Build_Cost_Multiplayer>1800</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Time_Seconds>20</Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites>UC_Level_Three_Tech_Upgrade</Tactical_Build_Prerequisites>
+		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+		<!--<Build_Limit_Current_Per_Player>0</Build_Limit_Current_Per_Player>-->
+		<!--<Build_Limit_Lifetime_Per_Player>0</Build_Limit_Lifetime_Per_Player>-->  
+		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
+
+		<!-- Non-Hero unit abilities description -->
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<!-- Primary ability -->
+			<Unit_Ability>
+				<Type>LURE</Type>
+				<Alternate_Name_Text>TEXT_TOOLTIP_SYSTEM_CONTROL</Alternate_Name_Text>
+				<Alternate_Description_Text>TEXT_SYSTEM_CONTROL_DESCRIPTION</Alternate_Description_Text>
+				<!-- If you change this - please make sure you communicate the change to artists (to Mike specifically).
+				     Any change to this radius will require a manual adjustment to the particle effect. Thank you. -->
+				<Effective_Radius>350</Effective_Radius>
+
+				<Target_Types>
+						AT_AT_Walker,
+						AT_ST_Walker,
+						AT_AA_Walker,
+						SPMAT_Walker,
+						Snowspeeder,
+						MPTL,
+						T2B_Tank,
+						T4B_Tank,
+						TIE_Crawler,
+						M1_Repulsor_Tank,
+						Pirate_Skiff,
+						Pirate_Skiff_E,
+						Pirate_Skiff_R,
+						Pirate_Skiff_U,
+						Empire_Anti_Infantry_Turret,
+						Rebel_Anti_Infantry_Turret,
+						Pirate_Anti_Infantry_Turret,
+						Empire_Anti_Vehicle_Turret,
+						Rebel_Anti_Vehicle_Turret,
+						Pirate_Anti_Vehicle_Turret,
+						Underworld_Mass_Driver_Turret,
+						Underworld_Torpedo_Turret,
+						Underworld_Rocket_Pod,
+						Empire_Grenade_Mortar,
+						Hutt_Grenade_Mortar,
+						Rebel_Rapid_Fire_Laser_Turret,
+						Hutt_Rapid_Fire_Laser_Turret,
+						Dark_Trooper_PhaseI,
+						Dark_Trooper_PhaseII,
+						Dark_Trooper_PhaseIII,
+						HAV_Juggernaut,
+						Lancet_Air_Artillery,
+						Gallofree_HTT_Transport,
+						Canderous_Assault_Tank,
+						Destroyer_Droid,
+						MAL_Rocket_Vehicle,
+						MZ8_Pulse_Cannon_Tank,
+						Swamp_Speeder_E,
+						Swamp_Speeder_R,
+						Swamp_Speeder_U,
+						Swamp_Speeder_P,
+						Pod_Walker_Rebel,
+						Pod_Walker_Empire,
+						Pod_Walker_Underworld,
+						Pod_Walker_Pirate,
+						Hutt_Pod_Walker,
+						Hutt_Skiff,
+						Hutt_Swamp_Speeder,
+						at-te,
+						AT-AP,
+						Republic_Swamp_Speeder,
+						Republic_Gunship,
+						SPHA-T
+				</Target_Types>
+
+				<Recharge_Seconds>50</Recharge_Seconds>
+				<Expiration_Seconds>6</Expiration_Seconds>
+				
+				<Is_Pulsing>Yes</Is_Pulsing>
+				<Pulse_Frequency_Secs>0.5</Pulse_Frequency_Secs>
+				<Max_Number_Of_Pulses>40</Max_Number_Of_Pulses>
+				<Particle_Effect>canderous_lure</Particle_Effect>
+	
+				<Mod_Multiplier>TAKE_DAMAGE_MULTIPLIER,	0.25f</Mod_Multiplier><!-- Invulnerable -->
+			</Unit_Ability>
+			
+		</Unit_Abilities_Data>
+	</GroundCompany>
+
+	<GroundVehicle Name="Hailfire_Droid">
+		<Text_ID>TEXT_UNIT_HAILFIRE</Text_ID>
+		<Encyclopedia_Good_Against> Republic_Swamp_Speeder AT_ST_Walker R_Ground_Light_Vehicle_Factory  </Encyclopedia_Good_Against>
+		<Encyclopedia_Vulnerable_To> Republic_Gunship Rebel_Anti_Vehicle_Turret </Encyclopedia_Vulnerable_To>
+  		<Encyclopedia_Text>TEXT_TOOLTIP_HAILFIRE</Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_LIGHT_VEHICLE</Encyclopedia_Unit_Class>
+		<Icon_Name>i_button_hailfire_tank.tga</Icon_Name>
+
+		<Land_Model_Name>cis_hailfire.ALO</Land_Model_Name>
+		<Scale_Factor>0.4</Scale_Factor>
+
+		<Select_Box_Scale>120</Select_Box_Scale>
+		<Select_Box_Z_Adjust>3.0f</Select_Box_Z_Adjust>		
+		<GUI_Bracket_Size>1</GUI_Bracket_Size>
+		<GUI_Bounds_Scale>0.35</GUI_Bounds_Scale>
+
+		<Max_Speed>3.5</Max_Speed>
+		<Max_Rate_Of_Turn>4.5</Max_Rate_Of_Turn>
+		<Mass>1.0</Mass>
+		<Size_Value>90</Size_Value>
+		<Space_Layer> Land </Space_Layer>
+
+		<Affiliation>Underworld</Affiliation>
+
+		<Armor_Type> Armor_2M </Armor_Type>
+		<Sensor_Range>200</Sensor_Range>
+		<Tactical_Health>275</Tactical_Health>
+		<Energy_Capacity>999</Energy_Capacity>
+		<Energy_Refresh_Rate>999</Energy_Refresh_Rate>
+		<Damage>21</Damage>
+		
+		<Behavior> SELECTABLE </Behavior>
+		<LandBehavior>AFFECTED_BY_SHIELD, IDLE, TARGETING, WEAPON, WALK_LOCOMOTOR, POWERED, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, SURFACE_FX, TELEKINESIS_TARGET, STUNNABLE, WIND_DISTURBANCE, DAMAGE_TRACKING, SQUASH</LandBehavior>
+
+		<Base_Shield_Penetration_Particle>Shield_Penetration_Effect_Particle</Base_Shield_Penetration_Particle>
+		<SurfaceFX_Name>Generic_Track</SurfaceFX_Name>
+
+		<Fire_Bone_A>MuzzleA_06</Fire_Bone_A>
+          	<Fire_Bone_B>MuzzleA_07</Fire_Bone_B>
+
+		<Projectile_Fire_Pulse_Count>1</Projectile_Fire_Pulse_Count>
+		<Projectile_Fire_Pulse_Delay_Seconds>0.75</Projectile_Fire_Pulse_Delay_Seconds>
+		<Projectile_Fire_Recharge_Seconds>1.25</Projectile_Fire_Recharge_Seconds>
+
+		<Targeting_Fire_Inaccuracy> Infantry, 20.0 </Targeting_Fire_Inaccuracy>
+		<Targeting_Fire_Inaccuracy> Vehicle, 0.0 </Targeting_Fire_Inaccuracy>
+		<Targeting_Fire_Inaccuracy> Air, 70.0 </Targeting_Fire_Inaccuracy>
+		<Targeting_Fire_Inaccuracy> Structure, 1.0 </Targeting_Fire_Inaccuracy>
+		<Targeting_Priority_Set>AntiVehicle</Targeting_Priority_Set>
+
+		<Type>Tracked</Type>
+
+		<Projectile_Types>Proj_MAL_Concussion_Missile, Proj_MAL_Carbonite_Missile </Projectile_Types>
+
+		<Land_FOW_Reveal_Range>320.0</Land_FOW_Reveal_Range>
+		<Targeting_Max_Attack_Distance>500.0</Targeting_Max_Attack_Distance>
+		<Targeting_Min_Attack_Distance> 10 </Targeting_Min_Attack_Distance>
+
+		<Targeting_Fire_Inaccuracy_Fixed_Radius> 40 </Targeting_Fire_Inaccuracy_Fixed_Radius> <!-- adding inaccuracy radius to MAL -->
+
+		<Land_Damage_Thresholds>1, 0.66, 0.33</Land_Damage_Thresholds>
+		<Land_Damage_Alternates>0, 1, 2</Land_Damage_Alternates>
+		<Land_Damage_SFX>null,SFX_Grenade_Detonation, SFX_Grenade_Detonation</Land_Damage_SFX>
+
+		<Death_Explosions>Large_Explosion_Land</Death_Explosions>
+		<Death_SFXEvent_Start_Die>Unit_Tank_Death_SFX</Death_SFXEvent_Start_Die>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+        <Remove_Upon_Death>true</Remove_Upon_Death>
+
+		<SFXEvent_Fire>Unit_Hailfire_Fire</SFXEvent_Fire>
+		<SFXEvent_Select>Unit_Select_Destroyer_Droid</SFXEvent_Select>
+		<SFXEvent_Move>Unit_Move_Destroyer_Droid</SFXEvent_Move>
+		<SFXEvent_Fleet_Move>Unit_Fleet_Move_Destroyer_Droid</SFXEvent_Fleet_Move>
+		<SFXEvent_Attack>Unit_Move_Destroyer_Droid</SFXEvent_Attack>
+		<SFXEvent_Guard>Unit_Move_Destroyer_Droid</SFXEvent_Guard>
+		<SFXEvent_Assist_Move> Unit_Move_Destroyer_Droid </SFXEvent_Assist_Move>		
+		<SFXEvent_Assist_Attack> Unit_Move_Destroyer_Droid </SFXEvent_Assist_Attack>
+		<SFXEvent_Engine_Idle_Loop> Unit_Tracked_Idle_Engine_Loop </SFXEvent_Engine_Idle_Loop>
+		<SFXEvent_Engine_Moving_Loop> Unit_Hailfire_Engine_Loop </SFXEvent_Engine_Moving_Loop>
+		<SFXEvent_Unit_Lost> UHD_Unit_Destroyed </SFXEvent_Unit_Lost>
+		<SFXEvent_Tactical_Build_Started> UHD_Reinforcements_En_Route </SFXEvent_Tactical_Build_Started>		
+		<SFXEvent_Tactical_Build_Complete> UHD_Reinforcements_Available </SFXEvent_Tactical_Build_Complete>		
+		<SFXEvent_Tactical_Build_Cancelled> UHD_Reinforcements_Cancelled  </SFXEvent_Tactical_Build_Cancelled>
+
+		<CategoryMask> Vehicle | AntiStructure | AntiVehicle </CategoryMask>
+		<MovementClass>Tracked</MovementClass>
+		<OccupationStyle>1x1</OccupationStyle>
+		<Victory_Relevant>yes</Victory_Relevant>
+		<Ground_Vehicle_Turret_Target> Yes </Ground_Vehicle_Turret_Target>
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+		<Overall_Length>20.0</Overall_Length>
+		<Overall_Width>20.0</Overall_Width>
+		<Has_Land_Evaluator>Yes</Has_Land_Evaluator>
+ 		<AI_Combat_Power>300</AI_Combat_Power>
+
+		<Idle_Chase_Range>0.0</Idle_Chase_Range>
+		<Guard_Chase_Range>200.0</Guard_Chase_Range>
+		<Attack_Move_Response_Range>150.0</Attack_Move_Response_Range>
+		<Targeting_Stickiness_Time_Threshold>5.0</Targeting_Stickiness_Time_Threshold>
+		<Targeting_Priority_Set>Rocket_Vehicle_Attack_Priority</Targeting_Priority_Set>
+		<Autonomous_Move_Extension_Vs_Attacker>0.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<No_Reflection_Below_Detail_Level>99</No_Reflection_Below_Detail_Level>
+		<No_Refraction_Below_Detail_Level>3</No_Refraction_Below_Detail_Level>
+		<Occlusion_Silhouette_Enabled>1</Occlusion_Silhouette_Enabled>
+
+		<Weather_Category>Tracked</Weather_Category>
+		<UnitCollisionClass> Vehicle </UnitCollisionClass>
+		<OverrideAcceleration> .05 </OverrideAcceleration>
+		<OverrideDeceleration> .05 </OverrideDeceleration>
+		<FormationSpacing> 1.75 </FormationSpacing>
+		<FormationOrder> 8 </FormationOrder>
+		<FormationGrouping> Standard </FormationGrouping>
+		<MinimumPushReturnDistance> 100 </MinimumPushReturnDistance>
+		<Custom_Hard_XExtent> 30.0 </Custom_Hard_XExtent>
+		<Custom_Hard_YExtent> 15.0 </Custom_Hard_YExtent>
+		<Custom_Hard_YExtent_Deployed> 24.0 </Custom_Hard_YExtent_Deployed>
+        <Ranking_In_Category>6</Ranking_In_Category>
+
+		<Blob_Shadow_Below_Detail_Level>2</Blob_Shadow_Below_Detail_Level>
+		<Blob_Shadow_Scale>120.0, 75.0</Blob_Shadow_Scale>
+		<Blob_Shadow_Material_Name>Generic_Shadow</Blob_Shadow_Material_Name>
+
+		<Tactical_Bribe_Cost>225</Tactical_Bribe_Cost>
+		<Score_Cost_Credits>230</Score_Cost_Credits>
+        <Converted_To_Enemy_Die_Time_Seconds>60</Converted_To_Enemy_Die_Time_Seconds>
+		<Influences_Capture_Point> False </Influences_Capture_Point>
+
+        <Destroy_When_Stunned_Over_Water>Yes</Destroy_When_Stunned_Over_Water>
+
+		<!-- Non-Hero unit abilities description -->
+		<Unit_Abilities_Data SubObjectList="Yes">
+
+			<!-- Primary ability -->
+			<Unit_Ability>
+				<Type>DEPLOY</Type>
+				<Alternate_Description_Text>TEXT_TOOLTIP_MAL_DEPLOY_DESCRIPTION</Alternate_Description_Text>
+			</Unit_Ability>
+			
+			<Unit_Ability>
+				<Type>SWAP_WEAPONS</Type>
+				<Alternate_Name_Text>TEXT_TOOLTIP_MAL_SWAP</Alternate_Name_Text>
+				<Alternate_Description_Text>TEXT_MAL_SWAP_DESCRIPTION</Alternate_Description_Text>
+                <GUI_Activated_Ability_Name>MAL_Swap_Weapon</GUI_Activated_Ability_Name> 
+                <Must_Be_Bought_On_Black_Market>Yes</Must_Be_Bought_On_Black_Market>
+			</Unit_Ability>
+			
+		</Unit_Abilities_Data>
+
+	</GroundVehicle>
+
+	<GroundCompany Name="Hailfire_Droid_Company">
+		<Text_ID>TEXT_UNIT_HAILFIRE_COMPANY</Text_ID>
+		<Encyclopedia_Good_Against> Republic_Swamp_Speeder AT_ST_Walker R_Ground_Light_Vehicle_Factory  </Encyclopedia_Good_Against>
+		<Encyclopedia_Vulnerable_To> Republic_Gunship Rebel_Anti_Vehicle_Turret </Encyclopedia_Vulnerable_To>
+		<Encyclopedia_Text>TEXT_TOOLTIP_HAILFIRE</Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_LIGHT_VEHICLE</Encyclopedia_Unit_Class>
+		<Icon_Name>i_button_hailfire_tank.tga</Icon_Name>
+
+		<GUI_Row> 1 </GUI_Row>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Damage>20</Damage>
+		<Autoresolve_Health>100</Autoresolve_Health>
+		
+		<Affiliation>Underworld</Affiliation>
+		<Build_Cost_Credits>1400</Build_Cost_Credits>
+		<Build_Time_Seconds>20</Build_Time_Seconds>
+		<Build_Time_Reduced_By_Multiple_Factories> Yes </Build_Time_Reduced_By_Multiple_Factories>
+		<Build_Tab_Land_Units>Yes</Build_Tab_Land_Units>
+		<Tech_Level>0</Tech_Level>
+		<Required_Timeline>0</Required_Timeline>
+		<Required_Ground_Base_Level>1</Required_Ground_Base_Level>
+		<Required_Star_Base_Level>0</Required_Star_Base_Level>
+		<Required_Special_Structures>U_Ground_Vehicle_Factory</Required_Special_Structures>
+		<Required_Planets />
+
+		<Behavior>DUMMY_GROUND_COMPANY</Behavior>
+		<Formation_Priority>2</Formation_Priority>
+		<Is_Escort>yes</Is_Escort>
+		<Ship_Class>tank</Ship_Class>
+		<Company_Transport_Unit>TF_Lander</Company_Transport_Unit>
+		<Company_Units>Hailfire_Droid, Hailfire_Droid, Hailfire_Droid</Company_Units>
+		<Max_Squad_Size> 1 </Max_Squad_Size>
+		<Score_Cost_Credits>180</Score_Cost_Credits>
+		<Population_Value>1</Population_Value>
+		<Maintenance_Cost>0.05</Maintenance_Cost>
+
+		<Cheap_Bribe_Cost>9</Cheap_Bribe_Cost>
+		<Expensive_Bribe_Cost>18</Expensive_Bribe_Cost>
+
+		<SFXEvent_Build_Started>UHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>UHD_Vehicle_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Missile_Launcher</SFXEvent_Build_Complete>
+		<SFXEvent_Fleet_Move>Unit_Fleet_Move_Missile_Launcher</SFXEvent_Fleet_Move>
+
+		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
+		<Tactical_Build_Cost_Multiplayer>1400</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Time_Seconds>15</Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites>UC_Level_Two_Tech_Upgrade</Tactical_Build_Prerequisites>
+		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+		<!--<Build_Limit_Current_Per_Player>0</Build_Limit_Current_Per_Player>-->
+		<!--<Build_Limit_Lifetime_Per_Player>0</Build_Limit_Lifetime_Per_Player>-->  
+		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
+
+		<!-- Non-Hero unit abilities description -->
+		<Unit_Abilities_Data SubObjectList="Yes">
+
+			<!-- Primary ability -->
+			<Unit_Ability>
+				<Type>DEPLOY</Type>
+				<Alternate_Description_Text>TEXT_TOOLTIP_MAL_DEPLOY_DESCRIPTION</Alternate_Description_Text>
+			</Unit_Ability>
+			
+			<Unit_Ability>
+				<Type>SWAP_WEAPONS</Type>
+				<Alternate_Name_Text>TEXT_TOOLTIP_MAL_SWAP</Alternate_Name_Text>
+				<Alternate_Description_Text>TEXT_MAL_SWAP_DESCRIPTION</Alternate_Description_Text>
+                <GUI_Activated_Ability_Name>MAL_Swap_Weapon</GUI_Activated_Ability_Name> 
+                <Must_Be_Bought_On_Black_Market>Yes</Must_Be_Bought_On_Black_Market>
+			</Unit_Ability>
+			
+		</Unit_Abilities_Data>
+
+	</GroundCompany>
+	
+	<GroundVehicle Name="Snail_Droid">
+		<Blob_Shadow_Below_Detail_Level>2</Blob_Shadow_Below_Detail_Level>
+		<Blob_Shadow_Scale>35.0, 35.0</Blob_Shadow_Scale>
+		<Blob_Shadow_Material_Name>Generic_Shadow</Blob_Shadow_Material_Name>
+		<Text_ID>TEXT_UNIT_TANK_DROID</Text_ID>
+		<Encyclopedia_Good_Against> Stormtrooper Clonetrooper </Encyclopedia_Good_Against>
+		<Encyclopedia_Vulnerable_To> M1_Repulsor_Tank AT-AP </Encyclopedia_Vulnerable_To>
+		<Land_Model_Name>CIS_Snail_Tank.ALO</Land_Model_Name>
+		<Mass>1.0</Mass>
+		<Scale_Factor>1.0</Scale_Factor>
+		<!--<Is_Sprite>No</Is_Sprite>-->
+		<Type>Tracked</Type>
+		<Deploys>No</Deploys>
+		<Affiliation>Underworld</Affiliation>
+		<Property_Flags>GoodInfantryCrusher | CanContainGarrison</Property_Flags>
+		<Garrison_Bone_Names>root</Garrison_Bone_Names>
+
+		<Garrison_Category> Infantry </Garrison_Category>
+		<Num_Garrison_Slots>4</Num_Garrison_Slots>
+		<Garrison_Exit_Dist>10</Garrison_Exit_Dist>
+		<Garrison_Enter_Dist>10</Garrison_Enter_Dist>
+		<Garrison_Radius>30</Garrison_Radius>
+
+		<Max_Speed>2.4</Max_Speed>
+		<Max_Rate_Of_Turn>18.0</Max_Rate_Of_Turn>
+		<Movement_Animation_Speed> 2.3 </Movement_Animation_Speed>
+		<Space_Layer> Land </Space_Layer>
+		<UnitCollisionClass> Vehicle </UnitCollisionClass>
+		<OverrideAcceleration> .2 </OverrideAcceleration>
+		<OverrideDeceleration> .2 </OverrideDeceleration>
+		<FormationSpacing> 1 </FormationSpacing>
+		<FormationOrder> 5 </FormationOrder>
+		<FormationGrouping> Standard </FormationGrouping>
+		<MinimumPushReturnDistance> 60 </MinimumPushReturnDistance>
+		<FormationRaggedness> 2.4 </FormationRaggedness>
+		<MaxJiggleDistance> 6 </MaxJiggleDistance>
+
+		<UseSecondaryFacing> true </UseSecondaryFacing>
+		<SecondaryTurnInPlaceROTCoefficient> .5 </SecondaryTurnInPlaceROTCoefficient>
+		<SecondaryTurnAngle> 90 </SecondaryTurnAngle>
+		<MinSecondaryTurnROTCoefficient> .2 </MinSecondaryTurnROTCoefficient>
+		<MaxSecondaryTurnROTCoefficient> .7 </MaxSecondaryTurnROTCoefficient>
+		<SecondaryTurnLookaheadDistance> 20 </SecondaryTurnLookaheadDistance>
+
+		<Land_Damage_Thresholds>1, 0.66, 0.33</Land_Damage_Thresholds>
+		<Land_Damage_Alternates>0, 1, 2</Land_Damage_Alternates>
+		<Land_Damage_SFX>null,SFX_Grenade_Detonation, SFX_Grenade_Detonation</Land_Damage_SFX>
+        <Remove_Upon_Death>true</Remove_Upon_Death>
+
+		<Ranged_Target_Z_Adjust>4.0</Ranged_Target_Z_Adjust>
+				
+		<Size_Value>60</Size_Value>
+		<Sensor_Range>80</Sensor_Range>
+		<Tactical_Health>225</Tactical_Health>
+		<Energy_Capacity>600</Energy_Capacity>
+		<Energy_Refresh_Rate>300</Energy_Refresh_Rate>
+		<GUI_Bracket_Size>1</GUI_Bracket_Size>
+
+		<Armor_Type> Armor_Vehicle_LT </Armor_Type>
+
+		<Behavior> SELECTABLE </Behavior>
+		<LandBehavior> SURFACE_FX, TREAD_SCROLL, WALK_LOCOMOTOR, IDLE, TARGETING, WEAPON, POWERED, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, TELEKINESIS_TARGET, STUNNABLE, WIND_DISTURBANCE, SURFACE_FX, HUNT, AFFECTED_BY_SHIELD, GARRISON_VEHICLE</LandBehavior>
+
+		<Tread_Scroll_Rate>0.12</Tread_Scroll_Rate>        
+		<SurfaceFX_Name>Generic_Track_Half</SurfaceFX_Name>
+
+		<Projectile_Types>Proj_Swamp_Speeder_Cannon_Red</Projectile_Types>
+		<Projectile_Fire_Pulse_Count>5</Projectile_Fire_Pulse_Count>
+		<Projectile_Fire_Pulse_Delay_Seconds>0.20</Projectile_Fire_Pulse_Delay_Seconds>
+		<Projectile_Fire_Recharge_Seconds>0.0</Projectile_Fire_Recharge_Seconds>
+		<Turret_Rotate_Extent_Degrees>30.0</Turret_Rotate_Extent_Degrees>
+		<Turret_Elevate_Extent_Degrees>30.0</Turret_Elevate_Extent_Degrees>
+
+		<Targeting_Fire_Inaccuracy> Infantry, 1.0 </Targeting_Fire_Inaccuracy>
+		<Targeting_Fire_Inaccuracy> Vehicle, 10.0 </Targeting_Fire_Inaccuracy>
+		<Targeting_Fire_Inaccuracy> Air, 70.0 </Targeting_Fire_Inaccuracy>
+		<Targeting_Fire_Inaccuracy> Structure, 5.0 </Targeting_Fire_Inaccuracy>
+
+		<Land_FOW_Reveal_Range>200</Land_FOW_Reveal_Range>
+		<Targeting_Max_Attack_Distance>200.0</Targeting_Max_Attack_Distance>
+
+		<Death_Explosions>Large_Explosion_Land</Death_Explosions>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Collidable_By_Projectile_Dead>No</Collidable_By_Projectile_Dead>
+		<Is_Squashable_By_Supercrusher>Yes</Is_Squashable_By_Supercrusher>
+
+		<CategoryMask> Vehicle | AntiInfantry </CategoryMask>
+		<Targeting_Priority_Set>AntiVehicleStructure</Targeting_Priority_Set>
+		<Icon_Name>i_button_enforcer.tga</Icon_Name>
+		<MovementClass>Hover</MovementClass>
+		<OccupationStyle>1x1</OccupationStyle>
+		<Victory_Relevant>yes</Victory_Relevant>
+		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
+		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
+		<Ground_Vehicle_Turret_Target> Yes </Ground_Vehicle_Turret_Target>
+		<Occlusion_Silhouette_Enabled>1</Occlusion_Silhouette_Enabled>
+
+		<Wind_Disturbance_Radius>50</Wind_Disturbance_Radius>
+		<Wind_Disturbance_Strength>10</Wind_Disturbance_Strength>
+		<Wind_Disturbance_Sphere_Alpha>0.2</Wind_Disturbance_Sphere_Alpha>
+
+		<SFXEvent_Build_Cancelled>RHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Fire>Unit_Tie_Crawler_Fire</SFXEvent_Fire>
+		<SFXEvent_Select>Unit_Select_Destroyer_Droid</SFXEvent_Select>
+		<SFXEvent_Move>Unit_Move_Destroyer_Droid</SFXEvent_Move>
+		<SFXEvent_Attack>Unit_Move_Destroyer_Droid</SFXEvent_Attack>
+		<SFXEvent_Guard>Unit_Move_Destroyer_Droid</SFXEvent_Guard>
+		<Death_SFXEvent_Start_Die>Unit_Tank_Death_SFX</Death_SFXEvent_Start_Die>
+
+		<SFXEvent_Assist_Move> Unit_Assist_Move_Swamp_Speeder </SFXEvent_Assist_Move>		
+		<SFXEvent_Assist_Attack> Unit_Assist_Attack_Swamp_Speeder</SFXEvent_Assist_Attack>
+
+		<SFXEvent_Engine_Idle_Loop> Unit_1L_Idle_Engine_Loop </SFXEvent_Engine_Idle_Loop>
+		<SFXEvent_Engine_Moving_Loop> Unit_1L_Moving_Engine_Loop </SFXEvent_Engine_Moving_Loop>
+
+		<Select_Box_Scale>50</Select_Box_Scale>
+		<Select_Box_Z_Adjust>3.0f</Select_Box_Z_Adjust>
+
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+		<Overall_Length>40.0</Overall_Length> <!-- For vehicle pitching up and down on terrain -->
+		<Overall_Width>25.0</Overall_Width> <!-- For vehicle rolling left and right on terrain (30 by geometry)-->
+        <Has_Land_Evaluator>Yes</Has_Land_Evaluator>
+        <AI_Combat_Power>100</AI_Combat_Power>
+	
+		<Weather_Category>Tracked</Weather_Category>
+		<Base_Shield_Penetration_Particle>Shield_Penetration_Effect_Particle</Base_Shield_Penetration_Particle>
+		<Influences_Capture_Point> False </Influences_Capture_Point>
+
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_TRANSPORT</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>TEXT_TOOLTIP_TANK_DROID</Encyclopedia_Text>
+
+		<Score_Cost_Credits> 300 </Score_Cost_Credits>
+
+		<Damage>15</Damage> <!-- Obsolete, but required for"combatant" behavior, which lets the AI use a unit -->
+
+        <Unit_Abilities_Data SubObjectList="Yes">
+            <Unit_Ability>
+                <Type>HUNT</Type>
+            </Unit_Ability>
+        </Unit_Abilities_Data>
+
+        <Converted_To_Enemy_Die_Time_Seconds>60</Converted_To_Enemy_Die_Time_Seconds>
+	</GroundVehicle>
+
+	<GroundCompany Name="Snail_Droid_Team">
+		<Text_ID>TEXT_UNIT_TANK_DROID_TEAM</Text_ID>
+		<Encyclopedia_Good_Against> TIE_Crawler SPMAT_Walker UC_Empire_Buildable_Anti_Infantry_Turret </Encyclopedia_Good_Against>
+		<Encyclopedia_Vulnerable_To> AT_AT_Walker M1_Repulsor_Tank UC_Empire_Buildable_Anti_Vehicle_Turret </Encyclopedia_Vulnerable_To>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Damage>30</Damage>
+		<Piracy_Value_Credits>50</Piracy_Value_Credits>
+		<Autoresolve_Health>100</Autoresolve_Health>
+		<Affiliation>Underworld</Affiliation>
+		<Required_Planets />
+		<Build_Cost_Credits>500</Build_Cost_Credits>
+		<Build_Time_Seconds>45</Build_Time_Seconds>
+		<Build_Time_Reduced_By_Multiple_Factories> Yes </Build_Time_Reduced_By_Multiple_Factories>
+		<Build_Tab_Land_Units>Yes</Build_Tab_Land_Units>
+		<Build_Initially_Locked>No</Build_Initially_Locked>
+		<Build_Can_Be_Unlocked_By_Slicer>No</Build_Can_Be_Unlocked_By_Slicer>
+		<Tech_Level>0</Tech_Level>
+		<Required_Timeline>0</Required_Timeline>
+		<!--<Required_Ground_Base_Level>3</Required_Ground_Base_Level>-->
+		<Required_Ground_Base_Level>1</Required_Ground_Base_Level>
+		<Required_Star_Base_Level>0</Required_Star_Base_Level>
+		<Required_Special_Structures>U_Ground_Vehicle_Factory</Required_Special_Structures>
+		<Behavior>DUMMY_GROUND_COMPANY</Behavior>
+		<Formation_Priority>1</Formation_Priority>
+		<Is_Escort>yes</Is_Escort>
+		<Ship_Class>tank</Ship_Class>
+		<Company_Transport_Unit>TF_Lander</Company_Transport_Unit>
+		<Company_Units>Snail_Droid, Snail_Droid, Snail_Droid, Snail_Droid</Company_Units>
+        <Icon_Name>i_button_enforcer.tga</Icon_Name>
+		<SFXEvent_Build_Started>UHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>UHD_Vehicle_Canceled</SFXEvent_Build_Cancelled>
+		<Population_Value>1</Population_Value>
+		<Score_Cost_Credits>250</Score_Cost_Credits>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_LIGHT_VEHICLE</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>TEXT_TOOLTIP_TANK_DROID</Encyclopedia_Text>
+
+		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
+		<Tactical_Build_Cost_Multiplayer>1000</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Time_Seconds>30</Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites />
+		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+		<!--<Build_Limit_Current_Per_Player>0</Build_Limit_Current_Per_Player>-->
+		<!--<Build_Limit_Lifetime_Per_Player>0</Build_Limit_Lifetime_Per_Player>--> 
+		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
+		
+		<Maintenance_Cost>0.05</Maintenance_Cost>
+		<Population_Value>1</Population_Value>
+        
+	</GroundCompany>
+
+	<GroundVehicle Name="Pirate_Skiff_U">
+		<Variant_Of_Existing_Type>Skiff</Variant_Of_Existing_Type>
+		<Affiliation>Underworld</Affiliation>
+		<Destruction_Survivors> Underworld_Merc_Skiff_Pilot, 1.0 </Destruction_Survivors>
+		<Land_Model_Name>NV_Pskiff.ALO</Land_Model_Name>
+		<Destruction_Survivors />
+	</GroundVehicle>
+	
+	<GroundVehicle Name="Gas_Collection_Droid">
+		<Blob_Shadow_Below_Detail_Level>3</Blob_Shadow_Below_Detail_Level>
+		<Blob_Shadow_Scale>10.0, 10.0</Blob_Shadow_Scale>
+		<Blob_Shadow_Material_Name>Generic_Shadow</Blob_Shadow_Material_Name>
+		<Blob_Shadow_Bone_Name>B_Chest</Blob_Shadow_Bone_Name>
+		<Text_ID>TEXT_UNIT_UNDERWORLD_GAS_COLLECTION_DROID</Text_ID>
+		<Encyclopedia_Good_Against>  </Encyclopedia_Good_Against>
+		<Encyclopedia_Vulnerable_To>  </Encyclopedia_Vulnerable_To>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_DROID</Encyclopedia_Unit_Class>
+		
+		<Land_Model_Name>w_bespin_collector_DROID.ALO</Land_Model_Name>
+		<Behavior>SELECTABLE</Behavior>
+  		<LandBehavior>ABILITY_COUNTDOWN, WALK_LOCOMOTOR, STUNNABLE, REVEAL,HIDE_WHEN_FOGGED,DAMAGE_TRACKING, IDLE,AFFECTED_BY_SHIELD,UNIT_AI</LandBehavior>
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+        <Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<CanCellStack>yes</CanCellStack>
+		<Mass>1.0</Mass>
+		
+        <Ranking_In_Category>8</Ranking_In_Category>
+		<Movement_Animation_Speed> 0.6 </Movement_Animation_Speed>
+		<Max_Speed>2.5</Max_Speed>
+		<Max_Rate_Of_Turn>8.0</Max_Rate_Of_Turn>
+		<Custom_Hard_XExtent> 3.5 </Custom_Hard_XExtent>
+		<Custom_Hard_YExtent> 3.5 </Custom_Hard_YExtent>
+		<Space_Layer> Land </Space_Layer>
+		<UnitCollisionClass> Vehicle </UnitCollisionClass>
+		<FormationSpacing> .5 </FormationSpacing>
+		<OverrideAcceleration> .2 </OverrideAcceleration>
+		<OverrideDeceleration> .2 </OverrideDeceleration>
+		<FormationOrder> 3 </FormationOrder>
+		<FormationGrouping> Standard </FormationGrouping>
+
+		<Garrison_Category> Infantry </Garrison_Category>
+		<Armor_Type> Armor_Infantry </Armor_Type>
+
+		<Scale_Factor>1.5</Scale_Factor>
+		<Is_Sprite>No</Is_Sprite>
+		<Type>Walk</Type>
+		<Deploys>No</Deploys>
+		<Affiliation>Underworld</Affiliation>
+		<Size_Value>10</Size_Value>
+		<Damage>4</Damage>
+		<Sensor_Range>200</Sensor_Range>
+		<Shield_Points>0</Shield_Points>
+		<Tactical_Health>20</Tactical_Health>
+		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
+		<Energy_Capacity>0</Energy_Capacity>
+		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
+		<Victory_Relevant>no</Victory_Relevant>
+		<Projectile_Types />
+		<Land_FOW_Reveal_Range>150.0</Land_FOW_Reveal_Range>
+
+		<Ranged_Target_Z_Adjust>7.0</Ranged_Target_Z_Adjust>
+		<Mouse_Collide_Override_Sphere_Radius> 10.0 </Mouse_Collide_Override_Sphere_Radius>
+
+		<CategoryMask> Vehicle </CategoryMask>
+		<MovementClass> Infantry </MovementClass>
+
+		<Influences_Capture_Point> False </Influences_Capture_Point>
+
+		<SFXEvent_Select>Unit_Select_MPTL_Spotter</SFXEvent_Select>
+		<SFXEvent_Move>Unit_Move_MPTL_Spotter</SFXEvent_Move>
+		<SFXEvent_Attack>Unit_Attack_MPTL_Spotter</SFXEvent_Attack>
+		<SFXEvent_Guard>Unit_Guard_MPTL_Spotter</SFXEvent_Guard>
+		<SFXEvent_Assist_Move> Unit_Assist_Move_MPTL_Spotter </SFXEvent_Assist_Move>		
+		<SFXEvent_Assist_Attack> Unit_Assist_Attack_MPTL_Spotter </SFXEvent_Assist_Attack>
+		<SFXEvent_Fire>Unit_MPTL_Fire</SFXEvent_Fire>
+		<Death_SFXEvent_Start_Die>Unit_Speeder_Bike_Death_SFX</Death_SFXEvent_Start_Die>
+
+		<Land_Damage_Thresholds>1, 0.66, 0.33</Land_Damage_Thresholds>
+		<Land_Damage_Alternates>0, 1, 2</Land_Damage_Alternates>
+		<Land_Damage_SFX>null,SFX_Grenade_Detonation, SFX_Grenade_Detonation</Land_Damage_SFX>
+
+		<Death_Explosions_End>Small_Explosion_Land</Death_Explosions_End>
+		<Death_Persistence_Duration>0.0</Death_Persistence_Duration>
+		<Remove_Upon_Death>true</Remove_Upon_Death>
+
+		<OccupationStyle>1x1</OccupationStyle>
+
+		<No_Reflection_Below_Detail_Level>99</No_Reflection_Below_Detail_Level>
+		<No_Refraction_Below_Detail_Level>99</No_Refraction_Below_Detail_Level>
+		<Occlusion_Silhouette_Enabled>1</Occlusion_Silhouette_Enabled>
+		<Ground_Infantry_Turret_Target> Yes </Ground_Infantry_Turret_Target>
+		<Is_Squashable> Yes </Is_Squashable>
+		<AI_Combat_Power>3</AI_Combat_Power>
+
+		<Select_Box_Scale>27</Select_Box_Scale>
+		<Select_Box_Z_Adjust>3.0f</Select_Box_Z_Adjust>
+
+		<Base_Shield_Penetration_Particle>Shield_Penetration_Effect_Particle</Base_Shield_Penetration_Particle>
+		<Surface_Type_Cover_Damage_Shield>.25</Surface_Type_Cover_Damage_Shield>
+		<Weather_Category>Hover</Weather_Category>
+		<Icon_Name>i_button_collector_droid.tga</Icon_Name>
+		<GUI_Bracket_Size>0</GUI_Bracket_Size>
+
+		<Score_Cost_Credits>30</Score_Cost_Credits>
+
+		<Tactical_Bribe_Cost>10</Tactical_Bribe_Cost>
+
+		<!-- Non-Hero unit abilities description -->
+		
+	</GroundVehicle>
+	
+	<GroundVehicle Name="Gas_Collection_Droid_Full">
+		<Variant_Of_Existing_Type>Gas_Collection_Droid</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_UNDERWORLD_GAS_COLLECTION_DROID_FULL</Text_ID>
+		<Scale_Factor>2.25</Scale_Factor>
+	</GroundVehicle>
+
+</Canderous_Tank_Data>
